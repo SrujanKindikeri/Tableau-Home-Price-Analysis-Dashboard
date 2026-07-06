@@ -86,4 +86,4 @@ https://public.tableau.com/views/homepricedata/Dashboard1
 **Srujan Kindikeri**
 
 - GitHub: https://github.com/SrujanKindikeri
-- LinkedIn: https://www.linkedin.com/in/kindikeri-srujan
+- LinkedIn: https://www.linkedin.com/in/kindikeri-srujan# Tableau-Home-Price-Analysis-Dashboard
